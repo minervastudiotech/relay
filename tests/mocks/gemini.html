@@ -1,0 +1,16 @@
+<!doctype html><html><body>
+<user-query><span class="query-text">Explain binary search trees.</span></user-query>
+<model-response><div class="model-response-text">A binary search tree keeps smaller values on the left.</div></model-response>
+<rich-textarea><div class="ql-editor ql-blank" contenteditable="true" role="textbox"><p><br></p></div></rich-textarea>
+<script>
+// Mimic Quill: handle paste of text/plain, ignore raw DOM writes for its model.
+const ed = document.querySelector('.ql-editor');
+ed.addEventListener('paste', (e) => {
+  e.preventDefault();
+  const t = e.clipboardData.getData('text/plain');
+  ed.innerHTML = '';
+  for (const line of t.split('\n')) { const p = document.createElement('p'); p.textContent = line || ''; ed.appendChild(p); }
+  window.__quillModel = t;
+});
+</script>
+</body></html>

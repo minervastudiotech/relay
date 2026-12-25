@@ -1,0 +1,101 @@
+{
+  "claude": {
+    "finalUrl": "https://claude.ai/login?from=logout&reauth=1&returnTo=%2Fnew%3F",
+    "title": "Sign in or create an account | Claude.ai",
+    "relayButtonMounted": true,
+    "messagesFound": 0,
+    "extractionMethod": "none",
+    "inputFound": null,
+    "counts": {
+      "userMessageTestid": 0,
+      "assistantMessageTestid": 0,
+      "authorRole": 0,
+      "userQuery": 0,
+      "modelResponse": 0,
+      "contenteditable": 0,
+      "textarea": 2,
+      "promptTextarea": 0,
+      "proseMirror": 0,
+      "qlEditor": 0
+    },
+    "bodySnippet": "Question what’s next Your thinking partner for big ambitions Continue with Google Continue with Apple OR Continue with email By continuing, you acknowledge Anthropic’s Privacy Policy. Download desktop app  Explore plans",
+    "httpStatus": "200"
+  },
+  "chatgpt": {
+    "finalUrl": "https://chatgpt.com/",
+    "title": "ChatGPT: Chat, Work, Create & Code with AI",
+    "relayButtonMounted": true,
+    "messagesFound": null,
+    "extractionMethod": null,
+    "inputFound": null,
+    "counts": {
+      "userMessageTestid": 0,
+      "assistantMessageTestid": 0,
+      "authorRole": 0,
+      "userQuery": 0,
+      "modelResponse": 0,
+      "contenteditable": 0,
+      "textarea": 1,
+      "promptTextarea": 0,
+      "proseMirror": 0,
+      "qlEditor": 0
+    },
+    "bodySnippet": "Log in Sign up for free New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Wher",
+    "httpStatus": "200"
+  },
+  "grok": {
+    "finalUrl": "https://grok.com/",
+    "title": "Grok",
+    "relayButtonMounted": true,
+    "messagesFound": 0,
+    "extractionMethod": "none",
+    "inputFound": {
+      "tag": "DIV",
+      "id": "",
+      "contenteditable": true,
+      "cls": "tiptap ProseMirror grok-3ajldb grok-12ycb6n grok-13i7bl2 grok-jbqb8w grok-ng3xce",
+      "aria": "Message Grok"
+    },
+    "counts": {
+      "userMessageTestid": 0,
+      "assistantMessageTestid": 0,
+      "authorRole": 0,
+      "userQuery": 0,
+      "modelResponse": 0,
+      "contenteditable": 1,
+      "textarea": 1,
+      "promptTextarea": 0,
+      "proseMirror": 1,
+      "qlEditor": 0
+    },
+    "bodySnippet": "Cookie notice. We use essential cookies that keep grok.com and your account sign-in page working and stay on. Optional cookies help with performance and advertising — accept, reject, or manage them. Close We use essentia",
+    "insertResult": {
+      "ok": true,
+      "method": "paste"
+    },
+    "inputAfter": "Relay insert test (not sent)",
+    "httpStatus": "200"
+  },
+  "gemini": {
+    "finalUrl": "https://gemini.google.com/app",
+    "title": "‎Google Gemini",
+    "relayButtonMounted": true,
+    "messagesFound": null,
+    "extractionMethod": null,
+    "inputFound": null,
+    "counts": {
+      "userMessageTestid": 0,
+      "assistantMessageTestid": 0,
+      "authorRole": 0,
+      "userQuery": 0,
+      "modelResponse": 0,
+      "contenteditable": 1,
+      "textarea": 0,
+      "promptTextarea": 0,
+      "proseMirror": 0,
+      "qlEditor": 0
+    },
+    "bodySnippet": "Gemini side_nav gemini_chat New chat spark_outline Agent schedule Scheduled movie Videos lock image_create Images info Sign in to save activity spark_outline About Gemini work For Business sell Subscriptions settings Set",
+    "httpStatus": "200"
+  }
+}

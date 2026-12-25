@@ -1,0 +1,8 @@
+name = "relay-handoff"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "relay-waitlist"
+database_id = "bbac273f-d942-4031-8071-daf7d4e801e2"

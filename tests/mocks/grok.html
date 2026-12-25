@@ -1,0 +1,12 @@
+<!doctype html><html><body>
+<div>
+  <div class="message-bubble" data-role="user">Plan a study schedule for finals.</div>
+  <div class="message-bubble" data-role="assistant">Here's a two-week plan. Which subjects are hardest?</div>
+</div>
+<form><textarea aria-label="Ask Grok anything" placeholder="Ask Grok anything"></textarea></form>
+<script>
+// Mimic React controlled textarea: track value via native setter + input event.
+const ta = document.querySelector('textarea');
+ta.addEventListener('input', () => { window.__grokState = ta.value; });
+</script>
+</body></html>

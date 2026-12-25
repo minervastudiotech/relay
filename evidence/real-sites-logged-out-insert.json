@@ -1,0 +1,63 @@
+{
+  "chatgpt": {
+    "ping": {
+      "ok": true,
+      "site": "chatgpt"
+    },
+    "ins": {
+      "ok": true,
+      "method": "textarea"
+    },
+    "after": [
+      {
+        "tag": "TEXTAREA",
+        "id": "mobile-composer-prompt",
+        "text": "Relay insert test line 1\nline 2 (not sent)"
+      }
+    ]
+  },
+  "gemini": {
+    "ping": {
+      "ok": true,
+      "site": "gemini"
+    },
+    "ins": {
+      "ok": true,
+      "method": "paste"
+    },
+    "after": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "text": "Relay insert test line 1\n\nline 2 (not sent)"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  "grok": {
+    "ping": {
+      "ok": true,
+      "site": "grok"
+    },
+    "ins": {
+      "ok": true,
+      "method": "paste"
+    },
+    "after": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "text": "Relay insert test line 1\n\nline 2 (not sent)"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "",
+        "text": "x"
+      }
+    ]
+  }
+}

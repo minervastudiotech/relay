@@ -1,0 +1,62 @@
+[
+  {
+    "name": "content script mounts floating Relay button on claude.ai",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "floating menu opens target AI in a new tab",
+    "pass": true,
+    "detail": "https://chatgpt.com/"
+  },
+  {
+    "name": "brief auto-inserted into target input",
+    "pass": true,
+    "detail": "\"# Handoff from Claude (via Relay)\\n\\n\\n\\n\\n## Project memory\\n\\nProject: Todo App\\n\\nWhat\""
+  },
+  {
+    "name": "inserted brief has project memory",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "inserted brief has conversation from source page",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "inserted brief has Honest Mode line",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "pending handoff cleared after insert",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "brief copied to clipboard from source page",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Gemini mock -> Grok mock: brief inserted into textarea",
+    "pass": true,
+    "detail": "\"# Handoff from Gemini (via Relay)\\n\\n## Project memory\\nProject\""
+  },
+  {
+    "name": "Insert project memory fills current chat input",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "popup shows unsupported note outside the 4 sites",
+    "pass": true,
+    "detail": "{\"cls\":\"note\",\"badge\":\"No supported chat\"}"
+  },
+  {
+    "name": "no page errors in e2e",
+    "pass": true,
+    "detail": ""
+  }
+]

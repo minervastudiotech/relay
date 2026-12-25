@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.cft/
+.env
+.env.*
+*.log
+.wrangler/
+tests/tls/key.pem

@@ -1,0 +1,20 @@
+<!doctype html><html><body>
+<div class="chat">
+  <div data-testid="user-message">Build a todo app with local storage.</div>
+  <div class="font-claude-response">Sure. I'll start with the data model and a render function.</div>
+  <div data-testid="user-message">Add due dates and a filter for overdue items.</div>
+  <div class="font-claude-response">Done: added dueDate field and an overdue filter. Next I'd add sorting.</div>
+</div>
+<fieldset><div class="ProseMirror" contenteditable="true" data-testid="chat-input"><p><br></p></div></fieldset>
+<script>
+// Mimic ProseMirror: only accept text through beforeinput insertText.
+const ed = document.querySelector('.ProseMirror');
+ed.addEventListener('beforeinput', (e) => {
+  if (e.inputType === 'insertText' && e.data != null) {
+    e.preventDefault();
+    ed.textContent = e.data;
+    window.__pmHandled = (window.__pmHandled || 0) + 1;
+  }
+});
+</script>
+</body></html>

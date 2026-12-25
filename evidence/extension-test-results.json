@@ -1,0 +1,195 @@
+{
+  "extId": "niddhgdjpfeiljgdgcmblmimaejdpnkh",
+  "results": [
+    {
+      "name": "extension loads unpacked via --load-extension",
+      "pass": true,
+      "detail": "id=niddhgdjpfeiljgdgcmblmimaejdpnkh"
+    },
+    {
+      "name": "extension service worker running",
+      "pass": true,
+      "detail": "chrome-extension://niddhgdjpfeiljgdgcmblmimaejdpnkh/background.js"
+    },
+    {
+      "name": "popup renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "popup default lastN=10 / maxChars=12000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "create project stored in chrome.storage.local",
+      "pass": true,
+      "detail": "\"Study Planner\""
+    },
+    {
+      "name": "1-project cap disables New project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cap note + waitlist link shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cap blocks opening form for 2nd project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "update project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "brief includes project memory",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "brief includes continue instruction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "brief without Honest Mode has no honest line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Honest Mode adds push-back instruction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Honest Mode persisted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "last N: keeps newest 10 of 25",
+      "pass": true,
+      "detail": "{\"aIncluded\":10,\"aHasFirst\":false,\"aHasLast\":true,\"bLen\":12158,\"bKeepsEnd\":true,\"bDropsStart\":true}"
+    },
+    {
+      "name": "max chars: oversized single message trimmed from start, keeps end",
+      "pass": true,
+      "detail": "len=12158"
+    },
+    {
+      "name": "claude mock: extracts conversation",
+      "pass": true,
+      "detail": "4 msgs [user,assistant,user,assistant] via site"
+    },
+    {
+      "name": "claude mock: brief inserted into input",
+      "pass": true,
+      "detail": "method=beforeinput; editor-model-updated=true"
+    },
+    {
+      "name": "claude mock: does not overwrite existing input text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chatgpt mock: extracts conversation",
+      "pass": true,
+      "detail": "3 msgs [user,assistant,user] via site"
+    },
+    {
+      "name": "chatgpt mock: brief inserted into input",
+      "pass": true,
+      "detail": "method=execCommand; editor-model-updated=true"
+    },
+    {
+      "name": "chatgpt mock: does not overwrite existing input text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "grok mock: extracts conversation",
+      "pass": true,
+      "detail": "2 msgs [user,assistant] via site"
+    },
+    {
+      "name": "grok mock: brief inserted into input",
+      "pass": true,
+      "detail": "method=textarea; editor-model-updated=true"
+    },
+    {
+      "name": "grok mock: does not overwrite existing input text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gemini mock: extracts conversation",
+      "pass": true,
+      "detail": "2 msgs [user,assistant] via site"
+    },
+    {
+      "name": "gemini mock: brief inserted into input",
+      "pass": true,
+      "detail": "method=paste; editor-model-updated=true"
+    },
+    {
+      "name": "gemini mock: does not overwrite existing input text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no chat DOM: degrades gracefully",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "delete project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no extension page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "mockReport": {
+    "claude": {
+      "extracted": 4,
+      "roles": "user,assistant,user,assistant",
+      "insert": {
+        "ok": true,
+        "method": "beforeinput"
+      }
+    },
+    "chatgpt": {
+      "extracted": 3,
+      "roles": "user,assistant,user",
+      "insert": {
+        "ok": true,
+        "method": "execCommand"
+      }
+    },
+    "grok": {
+      "extracted": 2,
+      "roles": "user,assistant",
+      "insert": {
+        "ok": true,
+        "method": "textarea"
+      }
+    },
+    "gemini": {
+      "extracted": 2,
+      "roles": "user,assistant",
+      "insert": {
+        "ok": true,
+        "method": "paste"
+      }
+    }
+  },
+  "errors": []
+}

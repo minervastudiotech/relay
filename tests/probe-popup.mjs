@@ -1,0 +1,10 @@
+import { chromium } from "playwright-core";
+const EXT = "/workspace/relay/extension";
+const ctx = await chromium.launchPersistentContext("/tmp/relay-pp-" + Date.now(), { executablePath: "/workspace/relay/.cft/chrome-linux64/chrome", headless: false, args: [`--disable-extensions-except=${EXT}`, `--load-extension=${EXT}`, "--no-first-run"] });
+const sw = ctx.serviceWorkers()[0] || await ctx.waitForEvent("serviceworker");
+const id = new URL(sw.url()).host;
+const p = await ctx.newPage();
+await p.goto(`chrome-extension://${id}/popup/popup.html`);
+await p.waitForTimeout(800);
+console.log(await p.evaluate(async () => ({ badge: document.getElementById("siteBadge").textContent, hidden: document.getElementById("unsupported").className, tabs: (await chrome.tabs.query({ active: true, currentWindow: true })).map(t => t.url) })));
+await ctx.close();

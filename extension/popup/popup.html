@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Relay</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span>Relay</div>
+    <span id="siteBadge" class="badge">…</span>
+  </header>
+
+  <section id="unsupported" class="note hidden">
+    Open claude.ai, chatgpt.com, grok.com or gemini.google.com to read a chat. You can still manage project memory and copy it here.
+  </section>
+
+  <section>
+    <div class="row between">
+      <label for="projectSelect">Project memory</label>
+      <span class="muted small">Free: 1 project</span>
+    </div>
+    <select id="projectSelect"></select>
+    <div id="projectForm" class="form hidden">
+      <input id="pName" placeholder="Project name" maxlength="80">
+      <textarea id="pBuilding" placeholder="What I'm building" rows="2" maxlength="2000"></textarea>
+      <textarea id="pStack" placeholder="Stack" rows="2" maxlength="2000"></textarea>
+      <textarea id="pDecisions" placeholder="Decisions so far" rows="2" maxlength="4000"></textarea>
+      <textarea id="pPreferences" placeholder="Preferences" rows="2" maxlength="2000"></textarea>
+      <div class="row">
+        <button id="saveProject" class="primary">Save</button>
+        <button id="cancelProject">Cancel</button>
+        <button id="deleteProject" class="danger hidden">Delete</button>
+      </div>
+    </div>
+    <div class="row">
+      <button id="newProject">New project</button>
+      <button id="editProject">Edit</button>
+      <button id="insertMemory">Insert into chat</button>
+    </div>
+    <p id="capNote" class="note hidden">Free plan is limited to 1 project. Unlimited ($5/mo) coming soon — <a id="waitlistLink" href="#" target="_blank" rel="noopener">join the waitlist</a>.</p>
+  </section>
+
+  <section>
+    <div class="row between">
+      <label class="switch"><input type="checkbox" id="honestMode"><span>Honest Mode</span></label>
+      <span class="muted small">asks the AI to push back</span>
+    </div>
+    <details>
+      <summary>Handoff settings</summary>
+      <div class="row">
+        <label>Last <input type="number" id="lastN" min="1" max="100" class="num"> messages</label>
+        <label>Max <input type="number" id="maxChars" min="1000" max="100000" step="500" class="num wide"> chars</label>
+      </div>
+    </details>
+  </section>
+
+  <section>
+    <label>Hand off to</label>
+    <div class="targets">
+      <button data-target="claude">Claude</button>
+      <button data-target="chatgpt">ChatGPT</button>
+      <button data-target="grok">Grok</button>
+      <button data-target="gemini">Gemini</button>
+    </div>
+    <button id="copyBrief" class="link">Copy brief only</button>
+    <pre id="preview" class="preview hidden"></pre>
+  </section>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <footer>Stored only on this device. No servers, no AI calls.</footer>
+  <script src="../content/core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

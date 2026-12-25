@@ -1,0 +1,16 @@
+import { chromium } from "playwright-core";
+import fs from "node:fs";
+const dir = fs.mkdtempSync("/tmp/relay-probe-");
+const ctx = await chromium.launchPersistentContext(dir, { executablePath: "/usr/bin/google-chrome", headless: false, args: ["--enable-unsafe-extension-debugging", "--no-first-run"] });
+const bs = await ctx.browser().newBrowserCDPSession();
+const { id } = await bs.send("Extensions.loadUnpacked", { path: "/workspace/relay/extension" });
+const p = await ctx.newPage();
+const cdp = await ctx.newCDPSession(p);
+await cdp.send("Target.setDiscoverTargets", { discover: true }).catch(e=>console.log(e.message));
+const t = await bs.send("Target.getTargets");
+console.log(t.targetInfos.map(x => x.type + " " + x.url).join("\n"));
+await p.goto("chrome://extensions");
+await p.waitForTimeout(1500);
+console.log((await p.evaluate(() => document.querySelector("extensions-manager").shadowRoot.textContent)).replace(/\s+/g," ").slice(0, 800));
+await p.screenshot({ path: "/workspace/relay/evidence/debug-extensions.png" });
+await ctx.close();

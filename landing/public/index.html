@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Relay — Never wait on an AI limit again.</title>
+  <meta name="description" content="Relay is a Chrome extension that hands your AI conversation and project memory to another AI when you hit a usage limit.">
+  <meta property="og:title" content="Relay — Never wait on an AI limit again.">
+  <meta property="og:description" content="Hand off a chat from Claude, ChatGPT, Grok or Gemini, with your project memory attached.">
+  <meta name="theme-color" content="#0e0e0c">
+  <link rel="icon" href="/icon.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><span class="dot"></span>Relay</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a class="btn small" href="/relay-extension-v1.zip" download>Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Chrome extension · v1 early access</p>
+      <h1>Never wait on an AI limit again.</h1>
+      <p class="lede">When Claude, ChatGPT, Grok or Gemini stops mid-project, Relay packs the conversation and your project memory into one brief and opens it in another AI. No re-explaining.</p>
+      <div class="cta">
+        <a class="btn primary" href="/relay-extension-v1.zip" download>Download Relay v1</a>
+        <a class="btn" href="#waitlist">Join the waitlist</a>
+      </div>
+      <p class="fine">Free for 1 project. Loads unpacked in Chrome. Not on the Chrome Web Store yet.</p>
+    </section>
+
+    <section class="handoff" aria-hidden="true">
+      <div class="pane">
+        <div class="pane-head"><span>Claude</span><span class="limit">Usage limit reached</span></div>
+        <div class="line w80"></div><div class="line w60"></div><div class="line w70"></div>
+      </div>
+      <div class="arrow"><span></span></div>
+      <div class="pane">
+        <div class="pane-head"><span>ChatGPT</span><span class="ok">Brief inserted</span></div>
+        <div class="brief">
+          <div class="b-title">Project memory</div>
+          <div class="line w70"></div>
+          <div class="b-title">Recent conversation</div>
+          <div class="line w80"></div><div class="line w50"></div>
+          <div class="b-cont">Continue exactly where this left off…</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <span class="num">01</span>
+        <h2>Hand off</h2>
+        <p>One click reads the current chat, takes the last messages, and opens the AI you pick with a brief that says: continue exactly where this left off. The brief is always copied to your clipboard too.</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h2>Project memory</h2>
+        <p>Save what you're building, your stack, decisions and preferences once. Add it to any chat in one click, so the next AI starts with context instead of a blank page.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h2>Honest Mode</h2>
+        <p>Turn it on and Relay asks the AI to push back, point out flaws and weak assumptions, and not just agree with you.</p>
+      </article>
+    </section>
+
+    <section class="pricing">
+      <div>
+        <h2>Pricing</h2>
+        <p><strong>Free</strong> — 1 project, every handoff feature.</p>
+        <p><strong>Unlimited</strong> — $5/mo, coming soon. No payments are taken today.</p>
+      </div>
+    </section>
+
+    <section id="waitlist" class="waitlist">
+      <h2>Early access</h2>
+      <p>Get told when unlimited projects and the Web Store release are ready.</p>
+      <form id="waitlistForm" novalidate>
+        <label class="sr" for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+        <div class="hp" aria-hidden="true">
+          <label for="website">Website</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn primary" type="submit">Join</button>
+      </form>
+      <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install (unpacked)</h2>
+      <ol>
+        <li><a href="/relay-extension-v1.zip" download>Download the Relay v1 zip</a> and unzip it.</li>
+        <li>Open <code>chrome://extensions</code> and turn on <strong>Developer mode</strong> (top right).</li>
+        <li>Click <strong>Load unpacked</strong> and choose the unzipped folder (the one containing <code>manifest.json</code>).</li>
+        <li>Pin Relay, open a chat on Claude, ChatGPT, Grok or Gemini, and use the popup or the small Relay button at the bottom left.</li>
+      </ol>
+      <p class="fine">Works on claude.ai, chatgpt.com, grok.com and gemini.google.com. Chat sites change their page structure often, so if Relay can't fill an input, the brief is on your clipboard and you can paste it.</p>
+    </section>
+
+    <section class="privacy">
+      <h2>Privacy</h2>
+      <p>The extension stores your project memory and settings only locally, in your browser's extension storage. It makes no server calls and sends your conversations nowhere except the AI tab you choose to open. This website stores only the email address you submit to the waitlist.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Relay · v1</span>
+    <a href="https://minerva-studio.pages.dev/" rel="noopener">Made by Minerva Studio.tech</a>
+  </footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+import { chromium } from "playwright-core";
+const ctx = await chromium.launchPersistentContext("/tmp/relay-route-" + Date.now(), { executablePath: "/workspace/relay/.cft/chrome-linux64/chrome", headless: false });
+await ctx.route(/^https:\/\/(claude\.ai|chatgpt\.com)\//, (route) => { console.log("routed", route.request().url()); route.fulfill({ status: 200, contentType: "text/html", body: "<html><body>MOCK</body></html>" }); });
+const p = await ctx.newPage();
+await p.goto("https://claude.ai/chat/abc");
+console.log("claude:", (await p.content()).slice(0, 120));
+const q = await ctx.newPage();
+await q.goto("https://chatgpt.com/");
+console.log("chatgpt:", (await q.content()).slice(0, 120));
+await ctx.close();
