@@ -1,0 +1,201 @@
+{
+  "390": {
+    "overlap": {
+      "intersects": false,
+      "popup": [
+        20,
+        607,
+        258,
+        948
+      ],
+      "brief": [
+        20,
+        460,
+        370,
+        593
+      ]
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "fonts": {
+      "h1": "Geist, \"Helvetica Neue\", Arial, sans-serif",
+      "body": "Geist, \"Helvetica Neue\", Arial, sans-serif",
+      "newsreader": true,
+      "franklin": true
+    },
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 30,
+    "focus": [
+      {
+        "el": "A.skip",
+        "text": "Skip to content",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.brand",
+        "text": "Relay",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Install",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Early access",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.btn",
+        "text": "Download Relay",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.textlink",
+        "text": "Get early access",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "INPUT#email",
+        "text": "",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "BUTTON.btn",
+        "text": "Join",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Made by Minerva Studio.t",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      }
+    ],
+    "errors": []
+  },
+  "1440": {
+    "overlap": {
+      "intersects": false,
+      "popup": [
+        655,
+        187,
+        843,
+        455
+      ],
+      "brief": [
+        861,
+        296,
+        1278,
+        455
+      ]
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "fonts": {
+      "h1": "Geist, \"Helvetica Neue\", Arial, sans-serif",
+      "body": "Geist, \"Helvetica Neue\", Arial, sans-serif",
+      "newsreader": true,
+      "franklin": true
+    },
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 30,
+    "focus": [
+      {
+        "el": "A.skip",
+        "text": "Skip to content",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.brand",
+        "text": "Relay",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Install",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Early access",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.btn",
+        "text": "Download Relay",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A.textlink",
+        "text": "Get early access",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "INPUT#email",
+        "text": "",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "BUTTON.btn",
+        "text": "Join",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Made by Minerva Studio.t",
+        "outline": "solid 3px rgb(29, 78, 216)",
+        "visible": true
+      }
+    ],
+    "errors": []
+  },
+  "form": {
+    "email": "relay-neutral-form-1798178750895@example.com",
+    "message": "You're on the list. Thanks."
+  },
+  "download": {
+    "name": "relay-extension-v1.zip",
+    "failure": null
+  },
+  "install1440": {
+    "status": 200,
+    "h1": "Install Relay",
+    "overflow": false
+  },
+  "install390": {
+    "status": 200,
+    "h1": "Install Relay",
+    "overflow": false
+  },
+  "reducedMotion": {
+    "matches": true,
+    "scrollBehavior": "auto",
+    "animations": 0
+  },
+  "normalMotion": {
+    "scrollBehavior": "smooth",
+    "animations": 0
+  }
+}
