@@ -1,0 +1,171 @@
+{
+  "390": {
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "fonts": {
+      "h1": "Newsreader, Georgia, \"Times New Roman\", serif",
+      "body": "\"Libre Franklin\", \"Helvetica Neue\", Arial, sans-serif",
+      "newsreader": true,
+      "franklin": true
+    },
+    "contrastFails": [],
+    "contrastMin": 6.16,
+    "contrastSamples": 30,
+    "focus": [
+      {
+        "el": "A.skip",
+        "text": "Skip to content",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.brand",
+        "text": "Relay",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Install",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Early access",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.btn",
+        "text": "Download Relay",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.textlink",
+        "text": "Get early access",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "INPUT#email",
+        "text": "",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "BUTTON.btn",
+        "text": "Join",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Made by Minerva Studio.t",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      }
+    ],
+    "errors": []
+  },
+  "1440": {
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "fonts": {
+      "h1": "Newsreader, Georgia, \"Times New Roman\", serif",
+      "body": "\"Libre Franklin\", \"Helvetica Neue\", Arial, sans-serif",
+      "newsreader": true,
+      "franklin": true
+    },
+    "contrastFails": [],
+    "contrastMin": 6.16,
+    "contrastSamples": 30,
+    "focus": [
+      {
+        "el": "A.skip",
+        "text": "Skip to content",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.brand",
+        "text": "Relay",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Install",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Early access",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.btn",
+        "text": "Download Relay",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A.textlink",
+        "text": "Get early access",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "INPUT#email",
+        "text": "",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "BUTTON.btn",
+        "text": "Join",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      },
+      {
+        "el": "A",
+        "text": "Made by Minerva Studio.t",
+        "outline": "solid 3px rgb(143, 61, 34)",
+        "visible": true
+      }
+    ],
+    "errors": []
+  },
+  "form": {
+    "email": "relay-unslop-form-1798175847797@example.com",
+    "message": "You're on the list. Thanks."
+  },
+  "download": {
+    "name": "relay-extension-v1.zip",
+    "failure": null
+  },
+  "install1440": {
+    "status": 200,
+    "h1": "Install Relay",
+    "overflow": false
+  },
+  "install390": {
+    "status": 200,
+    "h1": "Install Relay",
+    "overflow": false
+  },
+  "reducedMotion": {
+    "matches": true,
+    "scrollBehavior": "auto",
+    "animations": 0
+  },
+  "normalMotion": {
+    "scrollBehavior": "smooth",
+    "animations": 0
+  }
+}

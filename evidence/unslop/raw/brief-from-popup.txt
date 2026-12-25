@@ -1,0 +1,14 @@
+# Handoff from another AI chat (via Relay)
+
+## Project memory
+Project: Study Planner
+What I'm building: A web app that turns a syllabus into a weekly revision plan
+Stack: Next.js, Supabase, Tailwind
+Decisions so far: Supabase auth; no payments in v1; plans stored per user
+Preferences: Short answers, TypeScript, explain trade-offs
+
+## Recent conversation
+(No conversation could be read from the page.)
+
+## Continue
+Continue exactly where this left off; here's what's done and what's next.
