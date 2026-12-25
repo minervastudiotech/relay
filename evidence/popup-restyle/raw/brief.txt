@@ -1,0 +1,24 @@
+# Handoff from Claude (via Relay)
+
+## Project memory
+Project: Study Planner
+What I'm building: A web app that turns a syllabus into a weekly revision plan
+Stack: Next.js, Supabase, Tailwind
+Decisions so far: Supabase auth; no payments in v1; plans stored per user
+Preferences: Short answers, TypeScript, explain trade-offs
+
+## Recent conversation
+### User
+Build a study planner that turns my syllabus into a weekly revision plan.
+
+### Assistant
+Sure. I'll start with the data model: subjects, topics, exam dates, and a plan table keyed by user.
+
+### User
+Add a way to mark topics as done and show progress per subject.
+
+### Assistant
+Done: topics now have a completed flag, and each subject shows a progress bar. Next I'd add reminders before exam dates.
+
+## Continue
+Continue exactly where this left off; here's what's done and what's next.

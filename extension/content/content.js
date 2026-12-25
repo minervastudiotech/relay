@@ -3,6 +3,7 @@
   "use strict";
   if (window.__relayLoaded) return;
   window.__relayLoaded = true;
+  const FONT_FACE = '@font-face{font-family:"Geist";src:url("' + chrome.runtime.getURL("fonts/geist.ttf") + '") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}';
   const Core = globalThis.RelayCore;
   const PENDING_TTL_MS = 3 * 60 * 1000;
 
@@ -14,7 +15,7 @@
       document.documentElement.appendChild(host);
       const sh = host.attachShadow({ mode: "open" });
       const style = document.createElement("style");
-      style.textContent = ".t{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#111110;color:#f3efe6;font:13px/1.4 ui-sans-serif,system-ui,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid #2c2b28;box-shadow:0 8px 30px rgba(0,0,0,.25);z-index:2147483647;max-width:min(440px,90vw)}";
+      style.textContent = FONT_FACE + ".t{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#0b0b0c;color:#ffffff;font:13px/1.4 Geist,\"Helvetica Neue\",Arial,sans-serif;padding:10px 14px;border-radius:8px;border:1px solid #27272a;box-shadow:0 6px 20px rgba(11,11,12,.18);z-index:2147483647;max-width:min(440px,90vw)}";
       const t = document.createElement("div");
       t.className = "t";
       sh.append(style, t);
@@ -79,18 +80,20 @@
     const sh = host.attachShadow({ mode: "open" });
     sh.innerHTML = `
       <style>
+        ${FONT_FACE}
         :host{all:initial}
-        .wrap{position:fixed;left:14px;bottom:14px;z-index:2147483646;font:13px/1.4 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#f3efe6}
+        button:focus-visible,.fab:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}
+        .wrap{position:fixed;left:14px;bottom:14px;z-index:2147483646;font:13px/1.4 Geist,"Helvetica Neue",Arial,sans-serif;color:#0b0b0c}
         button{font:inherit;cursor:pointer}
-        .fab{display:flex;align-items:center;gap:6px;background:#111110;color:#f3efe6;border:1px solid #2c2b28;border-radius:999px;padding:7px 12px;box-shadow:0 4px 18px rgba(0,0,0,.18);opacity:.85}
+        .fab{display:flex;align-items:center;gap:6px;background:#ffffff;color:#0b0b0c;border:1px solid #d4d4d8;border-radius:999px;padding:7px 13px;box-shadow:0 2px 8px rgba(11,11,12,.10);font-weight:500;letter-spacing:-.01em}
         .fab:hover{opacity:1}
-        .dot{width:6px;height:6px;border-radius:50%;background:#c4a574}
-        .menu{display:none;position:absolute;left:0;bottom:42px;min-width:190px;background:#111110;border:1px solid #2c2b28;border-radius:12px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+        .dot{display:none}
+        .menu{display:none;position:absolute;left:0;bottom:42px;min-width:190px;background:#ffffff;border:1px solid #e4e4e7;border-radius:10px;padding:6px;box-shadow:0 8px 24px rgba(11,11,12,.14)}
         .menu.open{display:block}
-        .menu .h{padding:6px 10px 4px;color:#a39e93;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-        .menu button{display:block;width:100%;text-align:left;background:none;border:0;color:#f3efe6;padding:7px 10px;border-radius:8px}
-        .menu button:hover{background:#1f1e1c}
-        .menu hr{border:0;border-top:1px solid #2c2b28;margin:4px 6px}
+        .menu .h{padding:6px 10px 4px;color:#5c5c63;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+        .menu button{display:block;width:100%;text-align:left;background:none;border:0;color:#0b0b0c;padding:7px 10px;border-radius:6px}
+        .menu button:hover{background:#f6f6f7}
+        .menu hr{border:0;border-top:1px solid #e4e4e7;margin:4px 6px}
       </style>
       <div class="wrap">
         <div class="menu" role="menu">

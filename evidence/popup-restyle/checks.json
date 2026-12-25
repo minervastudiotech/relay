@@ -1,0 +1,141 @@
+{
+  "390": {
+    "overlap": {
+      "intersects": false,
+      "gap": 14,
+      "popup": [
+        20,
+        607,
+        238,
+        338
+      ],
+      "brief": [
+        20,
+        460,
+        350,
+        133
+      ],
+      "captionTop": 963
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 31,
+    "errors": []
+  },
+  "768": {
+    "overlap": {
+      "intersects": false,
+      "gap": 16,
+      "popup": [
+        32,
+        680,
+        268,
+        380
+      ],
+      "brief": [
+        32,
+        397,
+        704,
+        267
+      ],
+      "captionTop": 1080
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 31,
+    "errors": []
+  },
+  "1024": {
+    "overlap": {
+      "intersects": false,
+      "gap": 16,
+      "popup": [
+        460,
+        374,
+        202,
+        287
+      ],
+      "brief": [
+        460,
+        155,
+        532,
+        202
+      ],
+      "captionTop": 681
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1024,
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 31,
+    "errors": []
+  },
+  "1280": {
+    "overlap": {
+      "intersects": false,
+      "gap": 16,
+      "popup": [
+        575,
+        408,
+        237,
+        336
+      ],
+      "brief": [
+        575,
+        155,
+        623,
+        237
+      ],
+      "captionTop": 764
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 31,
+    "errors": []
+  },
+  "1440": {
+    "overlap": {
+      "intersects": false,
+      "gap": 16,
+      "popup": [
+        655,
+        408,
+        237,
+        336
+      ],
+      "brief": [
+        655,
+        155,
+        623,
+        237
+      ],
+      "captionTop": 764
+    },
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "contrastFails": [],
+    "contrastMin": 6.63,
+    "contrastSamples": 31,
+    "errors": []
+  },
+  "form": {
+    "email": "relay-popup-restyle-1798179379717@example.com",
+    "message": "You're on the list. Thanks."
+  },
+  "download": {
+    "name": "relay-extension-v1.zip",
+    "failure": null,
+    "path": "/tmp/playwright-artifacts-naz6ga/de1e60fb-4c63-4da2-b6ad-fe80a152ba54"
+  }
+}

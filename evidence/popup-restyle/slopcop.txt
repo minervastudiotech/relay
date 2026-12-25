@@ -1,0 +1,7 @@
+
+[1mhttps://relay-handoff.pages.dev[0m
+[32m[1mLow slop[0m · score [1m0[0m/100 · 0/14 patterns
+
+
+[2mClean: Templated font, Hero font mix, Vibe purple, Gradients, Accent stripe, Glassmorphism, Colored glow, Emoji nav, Centered + Inter, Perma dark, 1·2·3 steps, Stat banner, Headline badge, FAQ[0m
+
